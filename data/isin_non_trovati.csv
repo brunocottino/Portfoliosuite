@@ -274,7 +274,7 @@ LU0300743944,Templeton Global High Yield Fund A (acc) EUR,FONDO,Obbligazionario 
 LU0300744835,Franklin Euro High Yield Fund Class A (Mdis),FONDO,Obbligazionario high yield euro,trovato ma senza storico utilizzabile
 LU0300745725,Templeton Global Total Return Fund A (Ydis) EUR,FONDO,Azionario globale,trovato ma senza storico utilizzabile
 LU0302445910,Schroder International Selection Fund Global Climate Change Equity A (USD) (Acc),FONDO,Azionario tematico (nessun ETF in lista),trovato ma senza storico utilizzabile
-LU0306804302,Schroder International Selection Fund Global Climate Change Equity A Hedged (EUR) (Acc),FONDO,Azionario tematico (nessun ETF in lista),trovato ma senza storico utilizzabile
+LU0306804302,Schroder International Selection Fund Global Climate Change Equity A Hedged (EUR) (Acc),FONDO,Azionario tematico (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0306806265,Schroder ISF Global Dividend Maximiser USD A Acc,FONDO,Azionario dividendi emergenti/Asia (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0306807586,Schroder ISF Global Dividend Maximiser USD A Dis,FONDO,Azionario dividendi emergenti/Asia (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0316492858,Templeton Global Value and Income Fund A (acc) EUR-H1,FONDO,Bilanciati e multi-asset (nessun ETF in lista),trovato ma senza storico utilizzabile
@@ -432,7 +432,6 @@ LU1022659475,Franklin Euro Short Duration Bond Fund A (Ydis) EUR,FONDO,Obbligazi
 LU1041599405,,FONDO,,ISIN non trovato su Yahoo Finance
 LU1041599744,,FONDO,,trovato ma senza storico utilizzabile
 LU1046421795,Fidelity Funds - Global Technology Fund A-Acc-USD,FONDO,Azionario tecnologia,ISIN non trovato su Yahoo Finance
-LU1054320970,DWS Invest ESG Multi Asset Income LD,FONDO,Bilanciati e multi-asset (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU1062843690,BGF Global Multi-Asset Income E2 Cap EUR Hdg,FONDO,Bilanciati e multi-asset (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU1064047639,AGIF - Allianz Emerging Markets Short Duration Bond - AM H2-EUR,FONDO,Obbligazionario emergenti valuta locale/corporate/breve (nessun ETF in lista),ticker 0P00013BMC.F trovato ma il nome 'Allianz Em Mkts Shrt Dur Bd AM H2 EUR' non corrisponde: verificare e scrivere ticker_manuale
 LU1075359262,AGIF - Allianz Best Styles Global Equity - A - EUR,FONDO,Azionario globale,trovato ma senza storico utilizzabile
@@ -506,8 +505,6 @@ LU3009549364,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3027064925,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3027066037,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3027067514,,FONDO,,ISIN non trovato su Yahoo Finance
-LU3027068249,,FONDO,,trovato ma senza storico utilizzabile
-LU3027068322,,FONDO,,trovato ma senza storico utilizzabile
 LU3027068595,,FONDO,,trovato ma senza storico utilizzabile
 LU3027068678,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3027069486,,FONDO,,trovato ma senza storico utilizzabile
@@ -517,13 +514,6 @@ LU3146750297,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3221815072,,FONDO,,trovato ma senza storico utilizzabile
 LU3221815155,,FONDO,,trovato ma senza storico utilizzabile
 LU3221815312,,FONDO,,trovato ma senza storico utilizzabile
-LU3223287379,,FONDO,,trovato ma senza storico utilizzabile
-LU3223287452,,FONDO,,trovato ma senza storico utilizzabile
-LU3223287536,,FONDO,,trovato ma senza storico utilizzabile
-LU3223287619,,FONDO,,trovato ma senza storico utilizzabile
-LU3223287700,,FONDO,,trovato ma senza storico utilizzabile
-LU3223290167,,FONDO,,trovato ma senza storico utilizzabile
-LU3223290241,,FONDO,,trovato ma senza storico utilizzabile
 LU3223290324,,FONDO,,trovato ma senza storico utilizzabile
 LU3223290597,,FONDO,,trovato ma senza storico utilizzabile
 LU3223290753,,FONDO,,trovato ma senza storico utilizzabile
@@ -541,11 +531,8 @@ LU3223296792,,FONDO,,trovato ma senza storico utilizzabile
 LU3223296875,,FONDO,,trovato ma senza storico utilizzabile
 LU3223300065,,FONDO,,trovato ma senza storico utilizzabile
 LU3223300222,,FONDO,,ISIN non trovato su Yahoo Finance
-LU3223300495,,FONDO,,trovato ma senza storico utilizzabile
 LU3223300578,,FONDO,,trovato ma senza storico utilizzabile
-LU3223300651,,FONDO,,trovato ma senza storico utilizzabile
-LU3223300735,,FONDO,,trovato ma senza storico utilizzabile
-LU3223303598,,FONDO,,trovato ma senza storico utilizzabile
+LU3223303598,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3223303671,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3230562343,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3285763689,,FONDO,,ISIN non trovato su Yahoo Finance
