@@ -198,7 +198,8 @@ def hedged_da_nome(nome: str) -> bool:
     n = _norm(nome)
     if re.search(r" (hedged|hdg|hedge|hr|h1|h2|bh|bdh|dh|bxh|lch|nch|ldh|ndh|ldhq|pfh|h) ", n):
         return True
-    return bool(re.search(r"(eur|usd|chf|gbp)h(acc|inc|dis|ad)? ", n)) or bool(re.search(r" h(eur|usd|chf) ", n))
+    return bool(re.search(r"(eur|usd|chf|gbp)h(acc|inc|dis|ad|c)? ", n) or re.search(r" h(eur|usd|chf) ", n)
+                or re.search(r" (acc|dis|inc)h ", n))
 
 
 def nome_base(nome: str) -> str:
@@ -590,7 +591,7 @@ def costruisci(strumenti, serie_m, flags, rf, rf_nota, data_rif, demo, extra_met
             "data_riferimento": data_rif.strftime("%Y-%m-%d"),
             "demo": demo,
             "fonte_prezzi": "SINTETICI (demo)" if demo else "Yahoo Finance, chiusure rettificate per dividendi e split, convertite in EUR",
-            "fonte_categorie": "demo" if demo else "categoria Morningstar riportata da Yahoo Finance, ricondotta alle categorie della pagina",
+            "fonte_categorie": "demo" if demo else "categoria Morningstar riportata da Yahoo Finance se disponibile, altrimenti ricavata dal nome del fondo (data/regole_nomi.csv)",
             "tasso_privo_rischio": rf_nota,
             **extra_meta,
         },

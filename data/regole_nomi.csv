@@ -1,4 +1,8 @@
 categoria,includi,escludi,copertura
+Obbligazionario aggregate euro,franklin european total return,,
+Obbligazionario flessibile/total return (nessun ETF in lista),templeton global (total return|bond),,
+Obbligazionario emergenti valuta locale/corporate/breve (nessun ETF in lista),(em|emerging markets|emerg mkts) blend,,
+Obbligazionario high yield globale/USD (nessun ETF in lista),franklin high yield fund|robeco high yield bonds,,
 Monetario USD,(money market|\bmm\b|money mkt).*\busd\b|\busd\b.*(money market|\bmm\b),,no
 Monetario EUR,(money market|\bmm\b|money mkt).*\beur\b|\beur\b.*(money market|\bmm\b)|sovereign short term mm,\busd\b|\bchf\b,
 Obbligazionario subordinati finanziari EUR hedged,algebris financial credit,\busd\b|\bchf\b|\bgbp\b,
