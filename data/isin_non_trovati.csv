@@ -142,9 +142,9 @@ LU0164100710,AXA WF - Euro Credit Plus A (thes.) EUR,FONDO,Obbligazionario corpo
 LU0168057262,,FONDO,,ISIN non trovato su Yahoo Finance
 LU0168341575,JPM Global Focus A (dist) - EUR,FONDO,Azionario globale,trovato ma senza storico utilizzabile
 LU0169527297,JPM Europe Strategic Dividend A (acc) - EUR,FONDO,Azionario dividendi Europa,trovato ma senza storico utilizzabile
-LU0170473374,Franklin European Total Return Fund A (acc) EUR,FONDO,Azionario Europa large cap,trovato ma senza storico utilizzabile
-LU0170473531,Franklin European Total Return Fund A (Mdis) EUR,FONDO,Azionario Europa large cap,trovato ma senza storico utilizzabile
-LU0170475312,Templeton Global Total Return Fund A (acc) USD,FONDO,Azionario globale,ISIN non trovato su Yahoo Finance
+LU0170473374,Franklin European Total Return Fund A (acc) EUR,FONDO,Obbligazionario aggregate euro,trovato ma senza storico utilizzabile
+LU0170473531,Franklin European Total Return Fund A (Mdis) EUR,FONDO,Obbligazionario aggregate euro,trovato ma senza storico utilizzabile
+LU0170475312,Templeton Global Total Return Fund A (acc) USD,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0170475585,,FONDO,,ISIN non trovato su Yahoo Finance
 LU0171283533,BlackRock Global Funds - Global Allocation Fund E2 EUR,FONDO,Bilanciati e multi-asset (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0171288508,BlackRock Global Funds - Systematic Global SmallCap E2 EUR,FONDO,Bilanciati e multi-asset (nessun ETF in lista),ISIN non trovato su Yahoo Finance
@@ -206,7 +206,7 @@ LU0229941660,Templeton European Insights Fund A (Ydis) EUR,FONDO,Azionario Europ
 LU0231203729,Franklin India Fund Class A (acc) USD,FONDO,Azionario India,trovato ma senza storico utilizzabile
 LU0231205187,Franklin India Fund Class A (acc) EUR,FONDO,Azionario India,trovato ma senza storico utilizzabile
 LU0234589181,Goldman Sachs Global Credit Portfolio (Hedged) A Dist.,FONDO,Materie prime e oro (nessun ETF in lista),ticker 0P00001FB3 trovato ma il nome 'GS Glbl Crdt (Hdg) A Inc USD' non corrisponde: verificare e scrivere ticker_manuale
-LU0234926953,Templeton Global Total Return Fund A (Mdis) EUR,FONDO,Azionario globale,trovato ma senza storico utilizzabile
+LU0234926953,Templeton Global Total Return Fund A (Mdis) EUR,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0236145453,DWS Invest Short Duration Credit LC,FONDO,Obbligazionario corporate euro breve,trovato ma senza storico utilizzabile
 LU0240877869,Schroder ISF Global Smaller Companies A Acc,FONDO,Azionario small/mid cap Europa o globale (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0241468122,Pictet - EUR Government Bonds-R,FONDO,Obbligazionario governativo/aggregate non euro (nessun ETF in lista),trovato ma senza storico utilizzabile
@@ -234,7 +234,7 @@ LU0260862304,Franklin India Fund Class A (Ydis) EUR,FONDO,Azionario India,trovat
 LU0260865158,Templeton Latin America Fund Class A (Ydis) EUR,FONDO,Azionario area/paese senza ETF (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0260869739,Franklin U.S. Opportunities Fund Class A (acc) EUR,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0260870158,Franklin Technology Fund Class A (acc) EUR,FONDO,Azionario tecnologia,trovato ma senza storico utilizzabile
-LU0260870661,Templeton Global Total Return Fund A (acc) EUR,FONDO,Azionario globale,ISIN non trovato su Yahoo Finance
+LU0260870661,Templeton Global Total Return Fund A (acc) EUR,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0261945553,Fidelity Funds - ASEAN Fund A Acc (USD),FONDO,Azionario area/paese senza ETF (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0261946288,Fidelity Funds - Global Bond Fund A Acc (USD),FONDO,Obbligazionario governativo/aggregate non euro (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0261946445,Fidelity Funds - Asia Equity ESG Fund A-ACC-EUR,FONDO,Azionario Asia ex Giappone,ISIN non trovato su Yahoo Finance
@@ -267,12 +267,12 @@ LU0289228842,JPM Europe Equity Plus A (perf) (dist) - EUR,FONDO,Azionario Europa
 LU0292454872,,FONDO,,ISIN non trovato su Yahoo Finance
 LU0293313325,Allianz GEM Equity High Dividend - AT - EUR,FONDO,Azionario dividendi emergenti/Asia (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0293313671,Allianz GEM Equity High Dividend - CT - EUR,FONDO,Azionario dividendi emergenti/Asia (nessun ETF in lista),trovato ma senza storico utilizzabile
-LU0294221097,Templeton Global Total Return Fund A (acc) EUR-H1,FONDO,Azionario globale,trovato ma senza storico utilizzabile
+LU0294221097,Templeton Global Total Return Fund A (acc) EUR-H1,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0300357554,DWS Invest Euro Corporate Bonds LC,FONDO,Obbligazionario corporate euro,trovato ma senza storico utilizzabile
 LU0300357638,DWS Invest Euro Corporate Bonds NC,FONDO,Obbligazionario corporate euro,trovato ma senza storico utilizzabile
 LU0300743944,Templeton Global High Yield Fund A (acc) EUR,FONDO,Obbligazionario high yield globale/USD (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0300744835,Franklin Euro High Yield Fund Class A (Mdis),FONDO,Obbligazionario high yield euro,trovato ma senza storico utilizzabile
-LU0300745725,Templeton Global Total Return Fund A (Ydis) EUR,FONDO,Azionario globale,trovato ma senza storico utilizzabile
+LU0300745725,Templeton Global Total Return Fund A (Ydis) EUR,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0302445910,Schroder International Selection Fund Global Climate Change Equity A (USD) (Acc),FONDO,Azionario tematico (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0306804302,Schroder International Selection Fund Global Climate Change Equity A Hedged (EUR) (Acc),FONDO,Azionario tematico (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0306806265,Schroder ISF Global Dividend Maximiser USD A Acc,FONDO,Azionario dividendi emergenti/Asia (nessun ETF in lista),trovato ma senza storico utilizzabile
@@ -312,7 +312,7 @@ LU0358729142,Schroder ISF Asian Local Currency Bond USD A Acc,FONDO,Obbligaziona
 LU0363447680,JPM EU Government Bond A (acc) - EUR,FONDO,Obbligazionario governativo euro,trovato ma senza storico utilizzabile
 LU0363468686,DWS Invest ESG Emerging Markets Top Dividend LD,FONDO,Azionario dividendi emergenti/Asia (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0363470237,DWS Invest Global Infrastructure LD,FONDO,Azionario infrastrutture,trovato ma senza storico utilizzabile
-LU0366773504,Templeton Global Total Return Fund A (Mdis) EUR-H1,FONDO,Azionario globale,trovato ma senza storico utilizzabile
+LU0366773504,Templeton Global Total Return Fund A (Mdis) EUR-H1,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0368678339,Fidelity Funds - Pacific Fund A Acc (EUR),FONDO,Azionario area/paese senza ETF (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0384405600,,FONDO,,trovato ma senza storico utilizzabile
 LU0384409263,,FONDO,,trovato ma senza storico utilizzabile
@@ -342,7 +342,7 @@ LU0432979614,JPM Global Healthcare A (acc) - USD,FONDO,Azionario salute,trovato 
 LU0441433728,DWS Invest Euro Corporate Bonds LD,FONDO,Obbligazionario corporate euro,trovato ma senza storico utilizzabile
 LU0441852612,JPM ASEAN Equity A (acc) - EUR,FONDO,Azionario area/paese senza ETF (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0441854154,JPM Asia Pacific Equity A (acc) - USD,FONDO,Azionario Asia Pacifico ex Giappone,trovato ma senza storico utilizzabile
-LU0450468185,Templeton Global Total Return Fund A (acc) CHF-H1,FONDO,Azionario globale,ISIN non trovato su Yahoo Finance
+LU0450468185,Templeton Global Total Return Fund A (acc) CHF-H1,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),ISIN non trovato su Yahoo Finance
 LU0472949915,Pictet - Global High Yield-HR EUR,FONDO,Obbligazionario high yield globale/USD (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0474967485,Pictet-Digital HR (EUR) (Acc),FONDO,Azionario tecnologia,trovato ma senza storico utilizzabile
 LU0474970273,Pictet - Global Megatrend Selection-HR EUR,FONDO,Bilanciati e multi-asset (nessun ETF in lista),trovato ma senza storico utilizzabile
@@ -355,7 +355,7 @@ LU0496367763,Franklin Gold and Precious Metals Fund Class A (acc) EUR,FONDO,Mate
 LU0496368142,Franklin Gold and Precious Metals Fund Class A (acc) EUR-H1,FONDO,Materie prime e oro (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0503631987,Pictet - Global Environmental Opportunities-R EUR,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0507268513,DWS Invest Global Real Estate Securities LD,FONDO,Immobiliare (nessun ETF in lista),trovato ma senza storico utilizzabile
-LU0517465034,Templeton Global Total Return Fund A (Ydis) EUR-H1,FONDO,Azionario globale,trovato ma senza storico utilizzabile
+LU0517465034,Templeton Global Total Return Fund A (Ydis) EUR-H1,FONDO,Obbligazionario flessibile/total return (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0522352862,,FONDO,,ISIN non trovato su Yahoo Finance
 LU0528227936,Fidelity Funds - Global Demographics Fd A-ACC-USD,FONDO,Azionario tematico (nessun ETF in lista),trovato ma senza storico utilizzabile
 LU0528228074,Fidelity Funds - Global Demographics Fd A-ACC-EUR (hedged),FONDO,Azionario tematico (nessun ETF in lista),trovato ma senza storico utilizzabile
@@ -547,5 +547,4 @@ LU3317521188,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3323646771,,FONDO,,ISIN non trovato su Yahoo Finance
 LU3323646854,,FONDO,,ISIN non trovato su Yahoo Finance
 IE00B19Z4B17,FTGF Royce US Small Cap Opportunity Fund A USD ACC,FONDO,Azionario USA small cap,prezzi non aggiornati
-LU0808758352,Templeton Global Total Return Fund A (Mdis) RMB-H1,FONDO,Azionario globale,nessun prezzo
 LU0808758436,Templeton Asian Growth Fund Class A (acc) RMB-H1,FONDO,Azionario Asia ex Giappone,nessun prezzo
